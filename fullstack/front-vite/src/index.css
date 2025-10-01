@@ -1,0 +1,89 @@
+/* Reset CSS Global Completo */
+
+/* 1. Box sizing universal */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remoção de margens e paddings padrão */
+body,
+h1, h2, h3, h4, h5, h6,
+p, blockquote, pre,
+dl, dd, ol, ul,
+figure, hr,
+fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Remoção de estilos de listas */
+ul, ol {
+  list-style: none;
+}
+
+/* 4. Remoção de estilos de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 5. Remoção de estilos de imagens */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 6. Remoção de estilos de formulários */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+}
+
+/* 7. HTML5 display fix para navegadores antigos */
+article, aside, details, figcaption, figure,
+footer, header, main, menu, nav, section {
+  display: block;
+}
+
+/* 8. Altura mínima do body */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* 9. Tabela sem espaçamento */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 10. Botões e interativos */
+button {
+  cursor: pointer;
+  background-color: transparent;
+}
+
+/* 11. Remoção de estilos de citações */
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: '';
+}
+
+/* 12. Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
